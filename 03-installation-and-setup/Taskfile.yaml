@@ -12,7 +12,7 @@ env:
   MARGIN: "1 1"
 
 tasks:
-  civo:00-authenticate-cli:
+  civo:00-authenticate-cli: #civo wont work as getting keys is very difficult and requires a credit card, so this is just for reference
     cmds:
       - cmd: |
           gum style "$(cat <<EOF
@@ -134,7 +134,7 @@ tasks:
   gcp:06-create-cluster:
     desc: "Create GKE cluster"
     vars:
-      GCP_PROJECT_ID: kubernetes-course-424917
+      GCP_PROJECT_ID: 'kubelearn27' #replace with your GCP project ID
     cmds:
       - |
         gcloud container clusters create ${CLUSTER_NAME} \
